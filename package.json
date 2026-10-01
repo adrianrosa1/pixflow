@@ -11,7 +11,7 @@
     },
     "dependencies": {
           "react": "^18.2.0",
-          "next": "^14.0.0",
+          "next": "^16.2.10",
           "framer-motion": "^10.16.0",
           "three": "^r157",
           "@react-three/fiber": "^8.14.0",
